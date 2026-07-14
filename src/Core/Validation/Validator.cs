@@ -11,9 +11,9 @@ namespace BirdBuildTool.Core.Validation
             Logger.Info("Starting Graph Validting.......");
             bool isValid = false;
 
-            if (HasCircularDependencies(graph))
+            if (!HasCircularDependencies(graph))
             {
-                isValid = false;
+                isValid = true;
             }
 
             if (isValid)

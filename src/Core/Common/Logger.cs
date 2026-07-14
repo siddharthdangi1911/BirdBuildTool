@@ -1,6 +1,4 @@
-﻿using BirdBuildTool.Core.Common;
-using System.Collections.Generic;
-
+﻿
 namespace BirdBuildTool.Core.Common
 {
     public static class Logger
